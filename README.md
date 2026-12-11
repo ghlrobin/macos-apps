@@ -16,6 +16,7 @@ The apps I use on my Mac, grouped by workflow. Click an app for its website or d
 | [Google Drive](https://www.google.com/drive/download/) | Cloud file sync | `brew install --cask google-drive` |
 | [KakaoTalk](https://apps.apple.com/us/app/kakaotalk/id869223134?mt=12) | Messaging and calls | `brew install --cask kakaotalk` |
 | [Slack](https://slack.com/downloads/mac) | Team messaging | `brew install --cask slack` |
+| [Tripsy](https://apps.apple.com/us/app/tripsy-travel-planner/id1429967544?platform=mac) | Plan trips and organize reservations | |
 | [Zoom](https://zoom.us/download) | Video meetings | `brew install --cask zoom` |
 
 ## Research & Writing
